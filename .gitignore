@@ -9,3 +9,4 @@ instance/
 migrations/
 *.sqlite3
 models/
+media/
